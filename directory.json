@@ -1879,6 +1879,89 @@
         "security"
       ],
       "addedAt": "2026-12-18"
+    },
+    {
+      "id": "x402-web-intel",
+      "name": "x402 Web Intel & SEO",
+      "tagline": "Crypto prices, scraping, DNS, SEO, AI-search & fix-pack agent from $0.002 USDC",
+      "description": "Pay-per-call Streamable HTTP MCP server on Base Mainnet USDC via x402 v2 (settle-after-success). Exposes 11 read-only web intelligence tools starting at $0.002: real-time crypto token prices, fast URL-to-Markdown scraping, DNS/SPF/DMARC security, weather and AQI, 10-point SEO and /llms.txt audits, company enrichment, whole-job SEO+security fix-pack agent, and e-commerce break-even ladders.",
+      "author": "thanvantuan",
+      "github": "https://github.com/thanvantuan/x402-web-intel-mcp",
+      "endpoint": "https://radar-day-gia.radardaygia.workers.dev/paid",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": ["base"],
+      "payTo": {
+        "base": "0x884b73DF4797C1D4D738b1eAeca17a26157aA32D"
+      },
+      "tools": [
+        {
+          "name": "crypto_token_intel",
+          "description": "Real-time crypto token prices, 24h % change, and confidence via DeFiLlama",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "scrape_fast",
+          "description": "Fast URL-to-Markdown extractor with OpenGraph and JSON-LD (up to 12k chars)",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "dns_fast",
+          "description": "Fast DNS lookup, SPF/DMARC email posture, and HSTS/CSP header check",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "weather_forecast",
+          "description": "Live weather, 7-day forecast, and air quality index via Open-Meteo",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "web_scrape_markdown",
+          "description": "Full web page to Markdown extractor with OpenGraph and JSON-LD",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "dns_email_security",
+          "description": "DNS records, SPF/DMARC posture, and HSTS/CSP header audit",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "seo_audit_fast",
+          "description": "10-point Technical SEO and /llms.txt AI-search scorecard",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "company_enrich",
+          "description": "Public domain firmographics, tech stack, socials, DNS/MX, and AI-search readiness",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "website_fix_pack_agent",
+          "description": "Whole-job SEO, /llms.txt, DNS/SPF/DMARC audit plus 5-file fix pack",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "ecommerce_break_even",
+          "description": "Marketplace fee, 1.5% ND117 tax, and 0-25% margin pricing ladder JSON",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "seo_fix_pack",
+          "description": "Full 10-point SEO audit plus 5 generated robots/sitemap/llms/JSON-LD files",
+          "priceUsdt": 0.1
+        }
+      ],
+      "tags": [
+        "crypto",
+        "seo",
+        "web-scraping",
+        "dns",
+        "security",
+        "enrichment",
+        "weather",
+        "data"
+      ],
+      "addedAt": "2026-12-21"
     }
   ]
 }
