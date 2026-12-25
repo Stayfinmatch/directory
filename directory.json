@@ -2548,6 +2548,68 @@
         "search"
       ],
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "skverity-kyb-firewall",
+      "name": "SKVerity 9-Chain KYB Firewall",
+      "tagline": "9-chain USDT/USDC freeze, EIP-7702 drainer, EU VAT/IBAN & OFAC pre-payment firewall",
+      "description": "Real-time pre-payment compliance and wallet security MCP across 9 chains (Base, Solana, TRON, Ethereum, Arbitrum, Optimism, Polygon, Avalanche, BNB): live USDT/USDC contract freeze checks, EIP-7702/Permit2 drainer detection, OFAC/EU/UK sanctions screening, and EU VIES VAT + IBAN verification.",
+      "author": "Stayfinmatch",
+      "github": "https://github.com/Stayfinmatch/skverity-x402-compliance",
+      "endpoint": "https://api.skdatalabs.com/paid",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "solana",
+        "arbitrum",
+        "polygon",
+        "avalanche",
+        "optimism"
+      ],
+      "payTo": {
+        "base": "0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A",
+        "solana": "4GhPjVaGdArELrHXrVRFNAHSJUiNc4ATM7bhb2gA1Z1p",
+        "arbitrum": "0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A",
+        "polygon": "0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A",
+        "avalanche": "0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A",
+        "optimism": "0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A"
+      },
+      "tools": [
+        {
+          "name": "run_agent_payment_firewall",
+          "description": "9-chain USDT/USDC contract freeze, OFAC sanctions & wallet continuity firewall",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "preflight_tron_evm_stablecoin_wire",
+          "description": "Pre-screen TRON, Solana & 7 EVM chain payouts for live USDT/USDC token freeze",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "audit_wallet_approvals_and_eip7702",
+          "description": "Detect risky ERC-20/Permit2 approvals and EIP-7702 wallet-drainer delegations",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "check_supplier_invoice_risk",
+          "description": "Verify B2B supplier IBAN/SWIFT country match, EU VIES VAT, GLEIF LEI & OFAC",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "screen_sanctions_fast",
+          "description": "Fast sanctions screening against 26,300+ OFAC SDN, EU, UK & UN entities",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "security",
+        "compliance",
+        "kyb",
+        "web3",
+        "finance"
+      ],
+      "addedAt": "2026-12-25"
     }
   ]
 }
